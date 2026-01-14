@@ -1,0 +1,9 @@
+{
+  "routingDefaults": {
+    "numItineraries": 3,
+    "walkSpeed": 1.4,
+    "maxWalkDistance": 2000,
+    "transferPenalty": 300,
+    "nonpreferredTransferPenalty": 900
+  }
+}

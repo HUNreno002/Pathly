@@ -1,0 +1,24 @@
+node_modules/
+dist/
+*.log
+.env
+data/
+
+# Valhalla data files (large OSM files)
+valhalla-data/*.osm.pbf
+valhalla-data/valhalla_tiles/
+valhalla-data/*.tar
+
+# OSRM data files (legacy)
+osrm-data/
+
+# GraphHopper data files (legacy)
+graphhopper-data/
+
+# OpenTripPlanner graphs / GTFS (large)
+otp/graphs/
+otp/**/*.pbf
+otp/**/*.zip
+otp/**/*.obj
+otp/**/*.sqlite
+otp/**/*.db

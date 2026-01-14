@@ -1,0 +1,31 @@
+{
+  "name": "pathly-hungary",
+  "version": "1.0.0",
+  "description": "Magyar útvonaltervező alkalmazás tömegközlekedéssel, autóval, gyalog és kerékpárral",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd backend && npm run dev",
+    "client:dev": "cd frontend && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:server": "cd backend && npm run build",
+    "build:client": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "npm run test:server && npm run test:client",
+    "test:server": "cd backend && npm test",
+    "test:client": "cd frontend && npm test"
+  },
+  "keywords": [
+    "routing",
+    "navigation",
+    "transit",
+    "hungary",
+    "openstreetmap",
+    "gtfs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
